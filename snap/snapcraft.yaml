@@ -460,12 +460,6 @@ parts:
     plugin: dump
     source: src/mysql/
 
-  patches:
-    source: src/patches
-    plugin: dump
-    prime:
-      - -*
-
   delay-on-failure:
     plugin: dump
     source: src/delay-on-failure/
@@ -479,11 +473,6 @@ parts:
       # These are needed by the ppc64el arch for building cryptography
       - rustc
       - cargo
-    after: [patches]
-    override-build: |
-      craftctl default
-      patch -p1 -d $CRAFT_PART_INSTALL/lib/python3*/site-packages/certbot < $CRAFT_STAGE/certbot-remove-default-config-files.patch
-      patch -p1 -d $CRAFT_PART_INSTALL/lib/python3*/site-packages/certbot < $CRAFT_STAGE/certbot-remove-storage-chown.patch
     override-prime: |
       craftctl default
       cd "$CRAFT_PRIME/lib/python3."*"/site-packages/"

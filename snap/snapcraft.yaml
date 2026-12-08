@@ -484,22 +484,6 @@ parts:
       craftctl default
       patch -p1 -d $CRAFT_PART_INSTALL/lib/python3*/site-packages/certbot < $CRAFT_STAGE/certbot-remove-default-config-files.patch
       patch -p1 -d $CRAFT_PART_INSTALL/lib/python3*/site-packages/certbot < $CRAFT_STAGE/certbot-remove-storage-chown.patch
-    override-prime: |
-      craftctl default
-      cd "$CRAFT_PRIME/lib/python3."*"/site-packages/"
-      
-      # If we have the dir with the underscore, make a link with the dot.
-      # This is needed to solve a issue affecting arm64. See #3461
-      for pkg in zope_*
-      do
-        for filename in ./$pkg-*.dist-info
-        do
-          if [ -d "$filename" ]; then
-            # Replace underscores in pkg name, then strip the ./pkg prefix from filename
-            ln -sf "$filename" "${pkg//_/.}${filename#./$pkg}"
-          fi
-        done
-      done
 
   setup-https:
     plugin: dump

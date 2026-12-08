@@ -1,9 +1,9 @@
---- a/_internal/constants.py	2026-05-07 21:44:23.000000000 +0000
-+++ b/_internal/constants.py	2026-05-07 21:46:34.000000000 +0000
-@@ -14,12 +14,7 @@
+--- a/_internal/constants.py	2026-12-08 21:10:53.000000000 +0000
++++ b/_internal/constants.py	2026-12-08 21:10:53.000000000 +0000
+@@ -22,12 +22,7 @@
  """Plugins Setuptools entry point before rename."""
  
- CLI_DEFAULTS = dict(
+ CLI_DEFAULTS: Dict[str, Any] = dict(  # pylint: disable=use-dict-literal
 -    config_files=[
 -        os.path.join(misc.get_default_folder('config'), 'cli.ini'),
 -        # https://freedesktop.org/wiki/Software/xdg-user-dirs/

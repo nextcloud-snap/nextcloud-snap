@@ -180,8 +180,8 @@ parts:
 
   nextcloud:
     plugin: dump
-    source: https://download.nextcloud.com/server/releases/nextcloud-35.0.3.tar.bz2
-    source-checksum: sha256/58401440ce81b7f8d445a8c2a8027572b616ef83592f96b121fd15ec8a1aed35
+    source: https://download.nextcloud.com/server/releases/nextcloud-35.0.4.tar.bz2
+    source-checksum: sha256/512ba61a58aa033d42c1fe672637c26c3826b78684e18260f1447a55d3d1d5ec
     organize:
       '*': htdocs/
       '.htaccess': htdocs/.htaccess

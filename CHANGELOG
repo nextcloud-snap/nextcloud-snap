@@ -1,3 +1,8 @@
+v 33.0.12snap1
+  - nextcloud: update to 33.0.12
+  - redis: update to 8.2.13
+  - apache: update to 2.4.72
+
 v 33.0.11snap3
   - mysql: update to 8.4.13.1
 

@@ -125,8 +125,8 @@ hooks:
 parts:
   apache:
     plugin: autotools
-    source: https://archive.apache.org/dist/httpd/httpd-2.4.71.tar.bz2
-    source-checksum: sha256/2bc5da5a33c247341de082717d4ebcb5cb49e8b73a05b7fddf7d5d6dc2f8de62
+    source: https://archive.apache.org/dist/httpd/httpd-2.4.72.tar.bz2
+    source-checksum: sha256/da1f6afbe82a8f4425a0b1990c7faf1f8dc0432e12ed540680c6d9054ec37051
 
     build-packages:
       - libbrotli-dev
@@ -180,8 +180,8 @@ parts:
 
   nextcloud:
     plugin: dump
-    source: https://download.nextcloud.com/server/releases/nextcloud-35.0.3.tar.bz2
-    source-checksum: sha256/58401440ce81b7f8d445a8c2a8027572b616ef83592f96b121fd15ec8a1aed35
+    source: https://download.nextcloud.com/server/releases/nextcloud-35.0.4.tar.bz2
+    source-checksum: sha256/512ba61a58aa033d42c1fe672637c26c3826b78684e18260f1447a55d3d1d5ec
     organize:
       '*': htdocs/
       '.htaccess': htdocs/.htaccess

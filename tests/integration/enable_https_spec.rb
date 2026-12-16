@@ -22,7 +22,7 @@ feature "Enabling HTTPS" do
 	# issues real certificates signed by a throwaway CA.
 	context "via an ACME server (Pebble, a synthetic Let's Encrypt)" do
 		# Pin both container images to the same Pebble release.
-		PEBBLE_VERSION = '2.10.1'
+		PEBBLE_VERSION = '2.10.3'
 		PEBBLE_IMAGE = "ghcr.io/letsencrypt/pebble:#{PEBBLE_VERSION}"
 		CHALLTESTSRV_IMAGE = "ghcr.io/letsencrypt/pebble-challtestsrv:#{PEBBLE_VERSION}"
 		# The ACME endpoint certificates are downloaded from the same tag.

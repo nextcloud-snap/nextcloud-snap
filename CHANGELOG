@@ -1,3 +1,6 @@
+v 35.0.4snap2
+  - certbot: update to 2.9.0
+
 v 35.0.4snap1
   - nextcloud: update to 35.0.4
   - redis: update to 8.2.13

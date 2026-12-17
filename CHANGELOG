@@ -1,3 +1,6 @@
+v 35.0.4snap3
+  - php: update to 8.4.29
+
 v 35.0.4snap2
   - certbot: update to 2.9.0
 
@@ -24,7 +27,7 @@ v 35.0.2snap2
 v 35.0.2snap1
   - nextcloud: update to 35.0.2
   - ci: configure Renovate for the snap dependencies
-  - tests: udpate ruby to 3.4.12
+  - tests: update ruby to 3.4.12
 
 v 34.0.5snap3
   - php: update to 8.4.27

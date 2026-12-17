@@ -1,3 +1,6 @@
+v 34.0.7snap2
+  - php: update to 8.4.29
+
 v 34.0.7snap1
   - nextcloud: update to 34.0.7
   - redis: update to 8.2.13

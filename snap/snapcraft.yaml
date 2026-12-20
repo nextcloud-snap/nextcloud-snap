@@ -306,8 +306,8 @@ parts:
 
   php-ext-apcu:
     plugin: make
-    source: https://github.com/krakjoe/apcu/archive/refs/tags/v5.1.28.tar.gz
-    source-checksum: sha256/0e60ba9d0fa4021c57a70c071f3d8f71de236275d084e560d5959fec4edd8c32
+    source: https://github.com/krakjoe/apcu/archive/refs/tags/v5.2.0.tar.gz
+    source-checksum: sha256/e01d1d9398dfd3e156b8bde36da054711734ab8ee04e1bac9bdb84bf153c3a5c
     after:
       - php
 

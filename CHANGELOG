@@ -1,3 +1,55 @@
+v 35.0.4snap3
+  - php: update to 8.4.29
+
+v 35.0.4snap2
+  - certbot: update to 2.9.0
+
+v 35.0.4snap1
+  - nextcloud: update to 35.0.4
+  - redis: update to 8.2.13
+  - apache: update to 2.4.72
+
+v 35.0.3snap3
+  - mysql: update to 8.4.13.1
+
+v 35.0.3snap2
+  - php: update to 8.4.28
+
+v 35.0.3snap1
+  - nextcloud: update to 35.0.3
+  - apache: update to 2.4.71
+
+v 35.0.2snap2
+  - apache: update to 2.4.70
+  - redis: update to 8.2.11
+  - tests: update selenium-webdriver to 4.52.0
+
+v 35.0.2snap1
+  - nextcloud: update to 35.0.2
+  - ci: configure Renovate for the snap dependencies
+  - tests: update ruby to 3.4.12
+
+v 34.0.5snap3
+  - php: update to 8.4.27
+  - certbot: update certifi to 2026.10.19
+
+v 34.0.5snap2
+  - mysql: update to 8.4.13
+  - mysql: configure innodb_log_file_size to 256MB
+  - ci: fix pr upload snap step
+
+v 34.0.5snap1
+  - nextcloud: update to 34.0.5
+  - snap: upgrade to core22
+  - php: allow for apc.shm_size configuration
+  - php: ensure the snap's php.ini is always loaded
+  - ci: test enable-https with Let's Encrypt Pebble
+
+v 34.0.4snap4
+  - php: update to 8.4.26
+  - apache: update to 2.4.69
+  - apache: flush packets to PHP-FPM more often
+
 v 34.0.4snap3
   - certbot: fix ppc64el builds
 

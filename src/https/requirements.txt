@@ -1,33 +1,24 @@
-acme==1.21.0
-# Certbot 1.21 imports pkg_resources at startup (certbot._internal.constants),
-# which setuptools removed in v82.0.0.
-setuptools<82
-asn1crypto==1.4.0
-certbot==1.21.0
-certifi==2026.10.19
-cffi==1.15.0
-chardet==4.0.0
-ConfigArgParse==1.5.3
-configobj==5.0.6
-cryptography==36.0.0
-future==0.18.0
-idna==3.3
-josepy==1.11.0
-mock==4.0.3
+acme==2.9.0
+certbot==2.9.0
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+ConfigArgParse==1.10.2
+configobj==5.0.9
+cryptography==46.0.7
+distro==1.9.0
+idna==3.21
+# acme/certbot 2.9.0 require ComparableX509 and CSR helpers removed in josepy 2.0.0.
+josepy==1.15.0
 parsedatetime==2.6
-pbr==5.8.0
-pycparser==2.21
-pyOpenSSL==21.0.0
-pyRFC3339==1.1
-pytz==2021.3
-requests==2.26.0
-requests-toolbelt==0.9.1
-six==1.16.0
-urllib3==1.26.7
-zope.component==5.0.1
-zope.deferredimport==4.3.1
-zope.deprecation==4.4.0
-zope.event==4.5.0
-zope.hookable==5.1.0
-zope.interface==5.4.0
-zope.proxy==4.5.0
+# pycparser 3.12+ requires Python >=3.11 (core22 uses Python 3.10).
+pycparser==3.11
+# acme/certbot 2.9.0 require OpenSSL.crypto CSR/X509Extension APIs removed in pyOpenSSL 26.0.0.
+pyOpenSSL==25.3.0
+# pyRFC3339 2.1.1+ requires Python >=3.11 (core22 uses Python 3.10).
+pyRFC3339==2.1.0
+pytz==2026.6
+requests==2.34.2
+setuptools==84.2.1
+typing-extensions==4.16.0
+urllib3==2.8.0

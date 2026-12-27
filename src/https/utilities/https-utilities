@@ -63,6 +63,17 @@ install_custom_certificate()
 {
 	enable_hsts=$4
 
+	# Make sure the snap can read all of the files before touching anything, so
+	# a bad path can't leave a half-replaced set of certificates behind.
+	for file in "$1" "$2" "$3"; do
+		if ! cat "$file" > /dev/null; then
+			echo "Unable to read '$file': make sure it exists and is located in a" \
+			     "directory the snap can read (run the subcommand with -h" \
+			     "for the list)" >&2
+			return 1
+		fi
+	done
+
 	mkdir -p "$(dirname "$CUSTOM_KEY")"
 	mkdir -p "$(dirname "$CUSTOM_CERT")"
 	mkdir -p "$(dirname "$CUSTOM_CHAIN")"
@@ -70,9 +81,9 @@ install_custom_certificate()
 	chmod 750 "$(dirname "$CUSTOM_CERT")"
 	chmod 750 "$(dirname "$CUSTOM_CHAIN")"
 
-	cp "$1" "$CUSTOM_CERT"
-	cp "$2" "$CUSTOM_KEY"
-	cp "$3" "$CUSTOM_CHAIN"
+	cp "$1" "$CUSTOM_CERT" || return 1
+	cp "$2" "$CUSTOM_KEY" || return 1
+	cp "$3" "$CUSTOM_CHAIN" || return 1
 
 	if [ "$enable_hsts" = true ]; then
 		touch "$CUSTOM_ENABLE_HSTS"

@@ -1,3 +1,9 @@
+v 35.0.4snap4
+  - snap: upgrade to core24
+  - phpredis: update to 6.4.0
+  - apcu: update to 5.2.0
+  - apache: enable timing log in debug mode
+
 v 35.0.4snap3
   - php: update to 8.4.29
 
